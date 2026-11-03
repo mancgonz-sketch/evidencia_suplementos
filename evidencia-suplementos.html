@@ -1,51 +1,4 @@
-<!D
-const COMPETENCIA_MENTAL = [
-  {
-    id:1,
-    titulo:"Auto-diálogo positivo (Self-talk)",
-    icono:"💬",
-    resumen:"Mejoras de rendimiento del 11% documentadas. El monólogo interno durante la carrera es una herramienta de rendimiento tan real como el entrenamiento físico.",
-    detalle:"El auto-diálogo positivo — lo que te decís a vos mismo durante la carrera — tiene evidencia científica sólida. Hay dos tipos: instructional ('mantené el ritmo', 'respirá profundo', 'relajá los hombros') y motivacional ('podés', 'quedó poco', 'sos fuerte'). El instructional funciona mejor en tareas técnicas o de ritmo; el motivacional en momentos de alta fatiga. Investigación muestra mejoras de rendimiento del 11% a través del auto-diálogo positivo. La clave es preparar las frases ANTES de la carrera — cuando la fatiga es alta, el cerebro necesita frases simples ya automatizadas, no improvisar.",
-    ejemplos:"💬 <b>Frases para preparar antes de la carrera:</b> 'Uno más' (para cuando querés parar) · 'Este dolor pasa, este ritmo no' · 'Mi cuerpo puede más que mi mente cree' · 'km [X], quedan [Y]' · ⚠️ Las frases negativas también funcionan — pero en sentido contrario. Reemplazar 'no puedo más' por 'estoy cansado Y voy a seguir' cambia la percepción del esfuerzo.",
-    refs:["Revisión de habilidades psicológicas en atletas de resistencia, PMC, 2025","Hatzigeorgiadis A. et al., Perspectives on Psychological Science — meta-análisis self-talk +11%"]
-  },
-  {
-    id:2,
-    titulo:"Visualización e imaginería mental",
-    icono:"🎬",
-    resumen:"90% de superposición de activación neurológica con la ejecución real. El cerebro no distingue completamente entre imaginar y hacer.",
-    detalle:"La visualización activa los mismos circuitos cerebrales que la ejecución real del movimiento — con una superposición de activación neurológica del 90%. Esto significa que practicar mentalmente una carrera tiene efectos reales en el sistema nervioso, no es solo 'motivación'. En ultra-trail especialmente, visualizar los tramos difíciles (el kilómetro más duro, la subida más larga, el momento del querer abandonar) antes de correrlos reduce el impacto psicológico cuando aparecen. El cerebro los 'reconoce' y los procesa como algo ya experimentado.",
-    ejemplos:"🎬 <b>Protocolo simple de visualización:</b> 10-15 min · Cerrar los ojos · Recorrer mentalmente el tramo o la carrera completa con todos los detalles sensoriales (temperatura, sonidos, esfuerzo) · Visualizar específicamente los momentos difíciles Y cómo los superás · Visualizar el cruce de la meta · Hacerlo la noche anterior y la mañana de la carrera.",
-    refs:["Guillot A. & Collet C., Journal of Sports Sciences — superposición neurológica visualización/ejecución 90%","Revisión habilidades mentales en ultra-trail, Springer Nature, Febrero 2026"]
-  },
-  {
-    id:3,
-    titulo:"Brain Endurance Training (BET)",
-    icono:"🧩",
-    resumen:"Agregar tareas cognitivas difíciles durante el entrenamiento físico aumenta la tolerancia a la fatiga mental. El cerebro también se entrena.",
-    detalle:"El BET (Entrenamiento de Resistencia Cerebral) se basa en un hallazgo clave: la acumulación de metabolitos cerebrales como adenosina, péptidos beta-amiloides y glutamato (sustancias químicas que se acumulan durante el esfuerzo prolongado) lleva a una disminución del control cognitivo (la capacidad del cerebro de tomar decisiones y mantener el esfuerzo). El BET consiste en agregar tareas cognitivas difíciles (test de Stroop, cálculos mentales, tareas de atención dividida) DURANTE el entrenamiento físico, para que el cerebro se habitúe a funcionar bien bajo fatiga cognitiva y física simultánea. El resultado: menor fatiga percibida a la misma carga física en la competencia.",
-    ejemplos:"🧩 <b>Ejercicios de BET durante el entrenamiento:</b> hacer cálculos mentales mientras corrés (multiplicaciones, contar hacia atrás de a 7 desde 100) · Resolver puzzles de palabras durante la bicicleta estática · Usar apps de entrenamiento cognitivo (Lumosity, Dual N-Back) en los últimos 20 min de un trote largo · Empezar con 10-15 min de tarea cognitiva por sesión y aumentar progresivamente.",
-    refs:["Marcora S.M. et al., Journal of Applied Physiology — BET y fatiga cerebral en resistencia","Revisión Brain Endurance Training, Sports Medicine, 2024-2025"]
-  },
-  {
-    id:4,
-    titulo:"Mindfulness en ultra-trail y resistencia",
-    icono:"🧘",
-    resumen:"El mindfulness apoya las funciones ejecutivas, la regulación emocional y la apreciación del dolor durante esfuerzos de más de 6 horas.",
-    detalle:"Una revisión narrativa (Mindfulness, Springer Nature, Febrero 2026) concluyó que el mindfulness puede apoyar las funciones ejecutivas (incluida la memoria de trabajo — la capacidad de mantener información mientras se actúa), la regulación emocional, los estados de flow y la apreciación del dolor durante el esfuerzo prolongado. Especialmente relevante en eventos de más de 6 horas donde la fatiga cognitiva (no solo física) es determinante. El mindfulness no es solo meditación sentado — en running incluye atención plena al ritmo respiratorio, al contacto del pie con el suelo, a la tensión muscular.",
-    ejemplos:"🧘 <b>Mindfulness aplicado a la carrera:</b> en momentos difíciles, hacer un 'escaneo corporal' rápido: ¿dónde hay tensión innecesaria? (mandíbula, hombros, puños) y soltar esa tensión · Anclar la atención a la respiración cuando el dolor mental quiere que pares · Practicar 5-10 min de meditación de atención plena en los días previos a la carrera para entrenar esa habilidad.",
-    refs:["Revisión Mindfulness en ultra-trail, Springer Nature, Febrero 2026","Birrer D. & Morgan G., Scandinavian Journal of Medicine & Science in Sports — mindfulness en deporte de resistencia"]
-  },
-  {
-    id:5,
-    titulo:"Control atencional — asociativo vs disociativo",
-    icono:"🎯",
-    resumen:"En carrera intensa, prestar atención al cuerpo (asociativo) supera a la distracción (disociativo). Escuchar música para evadirse puede ser contraproducente.",
-    detalle:"Hay dos estrategias atencionales durante la carrera: asociativa (concentrarse en el cuerpo — ritmo respiratorio, cadencia, sensaciones musculares) y disociativa (distraerse del esfuerzo — música, podcast, conversar). La investigación en corredores de ultra-maratón mostró que concentrarse en el ritmo de la carrera fue más efectivo que disociarse del dolor. Las técnicas disociativas pueden distraer de la información interoceptiva (las señales que el cuerpo manda sobre el esfuerzo) necesaria para la auto-regulación del ritmo y la detección temprana de problemas. Música para entrenamientos suaves: bien. Para carrera intensa donde el ritmo y la tolerancia al dolor importan: mejor sin música o con música de fondo baja.",
-    refs:["Revisión estrategias atencionales en ultra-maratón, Journal of Applied Sport Psychology, 2025","Masters K.S. & Ogles B.M. — asociativo vs disociativo en running de fondo"]
-  },
-];
-OCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -139,7 +92,7 @@ tr:hover td{background:rgba(255,255,255,0.03)}
         <button class="tab-btn" onclick="setTab('articular',this)" style="background:transparent;border:none;color:#555;padding:8px 16px;font-size:13px;font-weight:400;cursor:pointer;border-bottom:2px solid transparent;transition:all 0.15s;white-space:nowrap">🦴 Salud Articular</button>
         <button class="tab-btn" onclick="setTab('competencia',this)" style="background:transparent;border:none;color:#555;padding:8px 16px;font-size:13px;font-weight:400;cursor:pointer;border-bottom:2px solid transparent;transition:all 0.15s;white-space:nowrap">⚡ En Competencia</button>
         <button class="tab-btn" onclick="setTab('plantas',this)" style="background:transparent;border:none;color:#555;padding:8px 16px;font-size:13px;font-weight:400;cursor:pointer;border-bottom:2px solid transparent;transition:all 0.15s;white-space:nowrap">🌿 Plantas y Tés</button>
-        <button class="tab-btn" onclick="setTab('news',this)" style="background:transparent;border:none;color:#555;padding:8px 16px;font-size:13px;font-weight:400;cursor:pointer;border-bottom:2px solid transparent;transition:all 0.15s;white-space:nowrap">🆕 Novedades <span id="news-badge" style="background:#6366f1;color:#fff;border-radius:10px;padding:1px 6px;font-size:10px;margin-left:4px">76</span></button>
+        <button class="tab-btn" onclick="setTab('news',this)" style="background:transparent;border:none;color:#555;padding:8px 16px;font-size:13px;font-weight:400;cursor:pointer;border-bottom:2px solid transparent;transition:all 0.15s;white-space:nowrap">🆕 Novedades <span id="news-badge" style="background:#6366f1;color:#fff;border-radius:10px;padding:1px 6px;font-size:10px;margin-left:4px">75</span></button>
       </div>
     </div>
   </div>
@@ -237,7 +190,7 @@ const NEWS=[
   {date:"Mayo 2026",dateOrder:202605,tag:"NOTA CIENTÍFICA",tipo:"nota",categoria:"suplementos",tc:"#6366f1",tema:["general","energia"],title:"La disponibilidad energética como regulador neurocognitivo del rendimiento",supp:"Tema transversal",body:"Una revisión narrativa de 2026 integra mecanismos metabólicos, perceptivos y de toma de decisiones en el rendimiento de resistencia. La disponibilidad energética no solo afecta la fisiología — también regula la función cognitiva, la percepción de esfuerzo y la toma de decisiones bajo fatiga. No se trata solo de cuántas calorías se consumen, sino de cuándo y cómo están disponibles para el cerebro durante el esfuerzo.",source:"PubMed, Abril 2026"},
   {date:"Mayo 2026",dateOrder:202605,tag:"NOTA CIENTÍFICA",tipo:"nota",categoria:"suplementos",tc:"#6366f1",tema:["creatina"],title:"Creatina a largo plazo: sin aumento de efectos secundarios",supp:"Creatina monohidrato · Grupo A",body:"Un análisis de dosis-respuesta de abril de 2026 concluye que la dosis y la duración de la suplementación con monohidrato de creatina no están asociadas con aumento de efectos secundarios vs placebo. Esto refuerza el perfil de seguridad incluso en protocolos de carga (20 g/día por 5-7 días) y uso crónico. El miedo a que la creatina dañe los riñones sigue sin sustento científico en personas sanas.",source:"Antonio J. et al., JISSN, 2024 · PubMed, Abril 2026"},
   {date:"Mayo 2026",dateOrder:202605,tag:"ALERTA",tipo:"alerta",categoria:"suplementos",tc:"#ef4444",tema:["hongos","general"],title:"Hongos medicinales: cuidado con la calidad del mercado",supp:"Cordyceps · Reishi · Melena de León",body:"El mercado de suplementos de hongos medicinales está poco regulado. Problemas frecuentes: productos que usan micelio en lugar de cuerpo fructífero (menor concentración de activos), adulteración con almidón de arroz, contaminación con metales pesados y dosis de activos no declaradas. Buscar siempre certificación de terceros (NSF, Informed Sport, COA de laboratorio independiente) y porcentaje de activos declarado (beta-glucanos, cordycepina, triterpenos).",source:"FDA Warning Letters — suplementos fúngicos 2022-2024 · AIS Supplement Framework"},
-  {date:"Mayo 2026",dateOrder:202605,tag:"ALERTA",tipo:"alerta",categoria:"suplementos",tc:"#ef4444",tema:["general","doping"],title:"Pre-workouts multi-ingrediente: el mayor riesgo invisible del mercado",supp:"Grupo D — riesgo de contaminación",body:"El AIS reitera su advertencia sobre suplementos multi-ingrediente. Los 'proprietary blends' no declaran dosis individuales, pueden contener higenamina, sinefrina u otras sustancias prohibidas WADA sin declararlas. Múltiples atletas han sido sancionados por positivos en doping provenientes de suplementos que creían legales. Recomendación: siempre preferir ingredientes individuales certificados (Informed Sport, HASTA).",source:"AIS Supplement Framework 2025 · Sport Integrity Australia"},,
+  {date:"Mayo 2026",dateOrder:202605,tag:"ALERTA",tipo:"alerta",categoria:"suplementos",tc:"#ef4444",tema:["general","doping"],title:"Pre-workouts multi-ingrediente: el mayor riesgo invisible del mercado",supp:"Grupo D — riesgo de contaminación",body:"El AIS reitera su advertencia sobre suplementos multi-ingrediente. Los 'proprietary blends' no declaran dosis individuales, pueden contener higenamina, sinefrina u otras sustancias prohibidas WADA sin declararlas. Múltiples atletas han sido sancionados por positivos en doping provenientes de suplementos que creían legales. Recomendación: siempre preferir ingredientes individuales certificados (Informed Sport, HASTA).",source:"AIS Supplement Framework 2025 · Sport Integrity Australia"},
   {date:"Junio 2026",dateOrder:202606,tag:"INCORPORACIÓN",tipo:"incorporacion",categoria:"suplementos",tc:"#a855f7",tema:["melatonina","recuperacion"],title:"Melatonina: efecto indirecto — mejora sueño y recuperación, no es ergogénico directo",supp:"Melatonina · Nuevo · Grupo B",body:"Revisión sistemática de 21 ECA (Celorrio San Miguel et al., Nutrients, 2024): mejoras en estatus antioxidante, respuesta inflamatoria y daño muscular. ECA doble ciego 2025 (Mahdi et al., Sports): melatonina nocturna mejora rendimiento de alta intensidad y recuperación al día siguiente. Meta-análisis 2023 (PROSPERO): NO afecta VO₂max ni tiempo de prueba aeróbico. Su valor es en recuperación indirecta vía sueño y reducción de inflamación.",source:"Celorrio San Miguel A.M. et al., Nutrients, 2024 · Mahdi N. et al., Sports, Junio 2025 · Meta-análisis PROSPERO, 2023"},
   {date:"Junio 2026",dateOrder:202606,tag:"INCORPORACIÓN",tipo:"incorporacion",categoria:"suplementos",tc:"#a855f7",tema:["aceite-algas","omega-3"],title:"Aceite de algas: fuente original de EPA+DHA, opción vegana con biodisponibilidad comparable",supp:"Aceite de algas · Nuevo · Grupo B",body:"Los peces obtienen su EPA y DHA de microalgas. El aceite de algas va directo a la fuente original. Biodisponibilidad comparable al aceite de pescado al igualar la dosis EPA+DHA (Lane et al., 2014; revisión ISSN 2025). Sin contaminantes oceánicos, apto para veganos, más sostenible. Activos y mecanismos idénticos al aceite de pescado.",source:"Lane K. et al., Critical Reviews in Food Science and Nutrition, 2014 · Jäger R. et al., ISSN Review, 2025 · NIH ODS, 2025"},
   {date:"Junio 2026",dateOrder:202606,tag:"INCORPORACIÓN",tipo:"incorporacion",categoria:"suplementos",tc:"#a855f7",tema:["postbioticos","recuperacion"],title:"Postbióticos: microorganismos inactivados con beneficios emergentes en fatiga y preparación atlética",supp:"Postbióticos · Nuevo · Grupo B",body:"Microorganismos muertos y/o sus componentes más estables que probióticos, sin refrigeración. Revisión sistemática 2024 (Kerksick, Moon & Jäger, Nutrients, 11 ECA, 477 sujetos): beneficios en estado de ánimo, reducción de fatiga y preparación atlética. Área naciente con resultados prometedores.",source:"Kerksick C.M., Moon J.M., Jäger R., Nutrients, Marzo 2024 (doi: 10.3390/nu16050720)"},
@@ -776,6 +729,53 @@ const COMPETENCIA = {
     },
   ]
 };
+
+const COMPETENCIA_MENTAL = [
+  {
+    id:1,
+    titulo:"Auto-diálogo positivo (Self-talk)",
+    icono:"💬",
+    resumen:"Mejoras de rendimiento del 11% documentadas. El monólogo interno durante la carrera es una herramienta de rendimiento tan real como el entrenamiento físico.",
+    detalle:"El auto-diálogo positivo — lo que te decís a vos mismo durante la carrera — tiene evidencia científica sólida. Hay dos tipos: instructional ('mantené el ritmo', 'respirá profundo', 'relajá los hombros') y motivacional ('podés', 'quedó poco', 'sos fuerte'). El instructional funciona mejor en tareas técnicas o de ritmo; el motivacional en momentos de alta fatiga. Investigación muestra mejoras de rendimiento del 11% a través del auto-diálogo positivo. La clave es preparar las frases ANTES de la carrera — cuando la fatiga es alta, el cerebro necesita frases simples ya automatizadas, no improvisar.",
+    ejemplos:"💬 <b>Frases para preparar antes de la carrera:</b> 'Uno más' (para cuando querés parar) · 'Este dolor pasa, este ritmo no' · 'Mi cuerpo puede más que mi mente cree' · 'km [X], quedan [Y]' · ⚠️ Las frases negativas también funcionan — pero en sentido contrario. Reemplazar 'no puedo más' por 'estoy cansado Y voy a seguir' cambia la percepción del esfuerzo.",
+    refs:["Revisión de habilidades psicológicas en atletas de resistencia, PMC, 2025","Hatzigeorgiadis A. et al., Perspectives on Psychological Science — meta-análisis self-talk +11%"]
+  },
+  {
+    id:2,
+    titulo:"Visualización e imaginería mental",
+    icono:"🎬",
+    resumen:"90% de superposición de activación neurológica con la ejecución real. El cerebro no distingue completamente entre imaginar y hacer.",
+    detalle:"La visualización activa los mismos circuitos cerebrales que la ejecución real del movimiento — con una superposición de activación neurológica del 90%. Esto significa que practicar mentalmente una carrera tiene efectos reales en el sistema nervioso, no es solo 'motivación'. En ultra-trail especialmente, visualizar los tramos difíciles (el kilómetro más duro, la subida más larga, el momento del querer abandonar) antes de correrlos reduce el impacto psicológico cuando aparecen. El cerebro los 'reconoce' y los procesa como algo ya experimentado.",
+    ejemplos:"🎬 <b>Protocolo simple de visualización:</b> 10-15 min · Cerrar los ojos · Recorrer mentalmente el tramo o la carrera completa con todos los detalles sensoriales (temperatura, sonidos, esfuerzo) · Visualizar específicamente los momentos difíciles Y cómo los superás · Visualizar el cruce de la meta · Hacerlo la noche anterior y la mañana de la carrera.",
+    refs:["Guillot A. & Collet C., Journal of Sports Sciences — superposición neurológica visualización/ejecución 90%","Revisión habilidades mentales en ultra-trail, Springer Nature, Febrero 2026"]
+  },
+  {
+    id:3,
+    titulo:"Brain Endurance Training (BET)",
+    icono:"🧩",
+    resumen:"Agregar tareas cognitivas difíciles durante el entrenamiento físico aumenta la tolerancia a la fatiga mental. El cerebro también se entrena.",
+    detalle:"El BET (Entrenamiento de Resistencia Cerebral) se basa en un hallazgo clave: la acumulación de metabolitos cerebrales como adenosina, péptidos beta-amiloides y glutamato (sustancias químicas que se acumulan durante el esfuerzo prolongado) lleva a una disminución del control cognitivo (la capacidad del cerebro de tomar decisiones y mantener el esfuerzo). El BET consiste en agregar tareas cognitivas difíciles (test de Stroop, cálculos mentales, tareas de atención dividida) DURANTE el entrenamiento físico, para que el cerebro se habitúe a funcionar bien bajo fatiga cognitiva y física simultánea. El resultado: menor fatiga percibida a la misma carga física en la competencia.",
+    ejemplos:"🧩 <b>Ejercicios de BET durante el entrenamiento:</b> hacer cálculos mentales mientras corrés (multiplicaciones, contar hacia atrás de a 7 desde 100) · Resolver puzzles de palabras durante la bicicleta estática · Usar apps de entrenamiento cognitivo (Lumosity, Dual N-Back) en los últimos 20 min de un trote largo · Empezar con 10-15 min de tarea cognitiva por sesión y aumentar progresivamente.",
+    refs:["Marcora S.M. et al., Journal of Applied Physiology — BET y fatiga cerebral en resistencia","Revisión Brain Endurance Training, Sports Medicine, 2024-2025"]
+  },
+  {
+    id:4,
+    titulo:"Mindfulness en ultra-trail y resistencia",
+    icono:"🧘",
+    resumen:"El mindfulness apoya las funciones ejecutivas, la regulación emocional y la apreciación del dolor durante esfuerzos de más de 6 horas.",
+    detalle:"Una revisión narrativa (Mindfulness, Springer Nature, Febrero 2026) concluyó que el mindfulness puede apoyar las funciones ejecutivas (incluida la memoria de trabajo — la capacidad de mantener información mientras se actúa), la regulación emocional, los estados de flow y la apreciación del dolor durante el esfuerzo prolongado. Especialmente relevante en eventos de más de 6 horas donde la fatiga cognitiva (no solo física) es determinante. El mindfulness no es solo meditación sentado — en running incluye atención plena al ritmo respiratorio, al contacto del pie con el suelo, a la tensión muscular.",
+    ejemplos:"🧘 <b>Mindfulness aplicado a la carrera:</b> en momentos difíciles, hacer un 'escaneo corporal' rápido: ¿dónde hay tensión innecesaria? (mandíbula, hombros, puños) y soltar esa tensión · Anclar la atención a la respiración cuando el dolor mental quiere que pares · Practicar 5-10 min de meditación de atención plena en los días previos a la carrera para entrenar esa habilidad.",
+    refs:["Revisión Mindfulness en ultra-trail, Springer Nature, Febrero 2026","Birrer D. & Morgan G., Scandinavian Journal of Medicine & Science in Sports — mindfulness en deporte de resistencia"]
+  },
+  {
+    id:5,
+    titulo:"Control atencional — asociativo vs disociativo",
+    icono:"🎯",
+    resumen:"En carrera intensa, prestar atención al cuerpo (asociativo) supera a la distracción (disociativo). Escuchar música para evadirse puede ser contraproducente.",
+    detalle:"Hay dos estrategias atencionales durante la carrera: asociativa (concentrarse en el cuerpo — ritmo respiratorio, cadencia, sensaciones musculares) y disociativa (distraerse del esfuerzo — música, podcast, conversar). La investigación en corredores de ultra-maratón mostró que concentrarse en el ritmo de la carrera fue más efectivo que disociarse del dolor. Las técnicas disociativas pueden distraer de la información interoceptiva (las señales que el cuerpo manda sobre el esfuerzo) necesaria para la auto-regulación del ritmo y la detección temprana de problemas. Música para entrenamientos suaves: bien. Para carrera intensa donde el ritmo y la tolerancia al dolor importan: mejor sin música o con música de fondo baja.",
+    refs:["Revisión estrategias atencionales en ultra-maratón, Journal of Applied Sport Psychology, 2025","Masters K.S. & Ogles B.M. — asociativo vs disociativo en running de fondo"]
+  },
+];
 
 const PLANTAS = {
  "evidencia": [
